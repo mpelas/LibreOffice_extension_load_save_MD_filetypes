@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<oor:component-schema
+ xmlns:oor="http://openoffice.org/2001/registry"
+ xmlns:xs="http://www.w3.org/2001/XMLSchema"
+ oor:name="Settings"
+ oor:package="org.libreofficemd">
+ <component>
+  <group oor:name="Preferences">
+   <prop oor:name="PandocPath" oor:type="xs:string">
+    <value></value>
+   </prop>
+  </group>
+ </component>
+</oor:component-schema>

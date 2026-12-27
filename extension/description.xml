@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<description xmlns="http://openoffice.org/extensions/description/2006">
+  <identifier value="org.libreofficemd.bridge"/>
+  <version value="1.0.0"/>
+  <display-name>
+    <name lang="en">LibreOffice Markdown Bridge</name>
+  </display-name>
+  <publisher>
+    <name lang="en">mpelas</name>
+  </publisher>
+</description>
